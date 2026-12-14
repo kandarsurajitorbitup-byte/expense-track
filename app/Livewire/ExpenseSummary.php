@@ -6,8 +6,8 @@ use Livewire\Component;
 
 class ExpenseSummary extends Component
 {
-    public int $income = 50000;
-    public int $expenses = 17500;
+    public int $income = 75000;
+    public int $expenses = 28000;
     public int $expenseAmount = 0;
     public function addExpense(): void
     {

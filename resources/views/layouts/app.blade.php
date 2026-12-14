@@ -29,6 +29,8 @@
       <nav class="text-sm font-medium text-slate-600">
         <a href="{{ route('dashboard') }}" class="hover:text-brand-600">
           Dashboard</a>
+        <a href="{{ route('about') }}" class="hover:text-brand-600">
+          About</a>
       </nav>
     </div>
   </header>
