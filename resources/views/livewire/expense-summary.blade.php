@@ -71,7 +71,7 @@
 
 
             <div class="w-full bg-slate-300 rounded-full h-2">
-                <div class="bg-brand-600 h-2 rounded-full" style="width: 45%"></div>
+                <div class="bg-brand-600 h-2 rounded-full" style="width: {{ round($expensePercent) }}%"></div>
             </div>
 
 
